@@ -31,3 +31,13 @@ Run:
 - `SELECT ALL`
 - `HELP`
 - `QUIT`
+- ## Screenshots
+
+### Database Running
+![Database Running](01-Database-Running.png)
+
+### Inserting Records
+![Insert Records](02-Insert-Records.png)
+
+### Displaying Records
+![Select All](03-Select-All.png)
